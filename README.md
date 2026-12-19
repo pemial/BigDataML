@@ -73,9 +73,9 @@ CSV(data/raw) -> Pyspark -> Parquet + snappy + partitionBy("QuantityPurchased") 
 
 |||
 |--|--|
-|numTrees	|100, 200|
-|maxDepth	|5, 10|
-|thresholds	|[0.5, 0.5], [0.85, 0.15], [0.90, 0.10]|
+|numTrees	|20, 50|
+|maxDepth	|5, 8|
+|thresholds	|[0.80, 0,20], [0.85, 0.15], [0.90, 0.10]|
 
 ## Результаты обучения модели
 
